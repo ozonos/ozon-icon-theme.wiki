@@ -1,6 +1,6 @@
 # INTRODUCTION
-These guidelines are for applications icons and NOT for places and symbolics icons. The latter two are entire up to the Ozon team. Please don't do icons for any apps that come out of the box, these are also entirely up to the Ozon team. Feel free to do icons for apps that do not come out of the box. 
-Please read these guides carefully and follow them. Avoid icons that look too Numix-y or too Nitrux-y, we ought keeping Ozon ozon styled and not Numix or Nitrux styled.
+These guidelines are for applications icons and NOT for places and symbolic icons. The latter two are entire up to the Ozon team. Please don't do icons for any apps that come out of the box, these are also entirely up to the Ozon team. Feel free to do icons for apps that do not come out of the box. 
+Please read these guides carefully and follow them.
 In order to submit an icon please to a pull request and in it attach a 240*240 pixel preview of the icon as a .png image. We will review you request and if it is good enough - we will merge it. If it is not we will tell you what needs adjustment, so you can fix it.
 
 # ICON ANATOMY
@@ -33,3 +33,17 @@ are allowed, but don't overuse this style;
 * Avoid too dark or dull grey colours when possible;
 
 ### SYMBOL:
+
+Both gradients and plain colours are allowed;
+Transparency is allowed;
+
+# ADDITIONAL
+
+### SYMBOL SHADOWING
+
+* If you are going with a not fullscreen symbol that doesn't use transparency make start black 15% opaque shadow 1 pixel below it. If the symbol consists of multiple elements  press Ctrl +A on the symbol layer, then Ctrl + D, then merge the dublicate you just made, colour it pitch black and make it 15% opaque, move it 1 pixel below the symbol itself and then move it behind the symbol;
+
+* If you really have to you can move the shadow below the symbol 1 pixel to the right too, like in the clock icon;
+
+### EXTRA
+Do not make icons that look too Numix-y or too Nitrux-y, we ought keeping Ozon ozon styled and not Numix or Nitrux styled.
