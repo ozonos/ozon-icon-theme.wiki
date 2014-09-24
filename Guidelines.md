@@ -7,3 +7,11 @@ These guidelines are for applications icons and NOT for places and symbolics ico
 * Canvas size - 48*48 pixels;
 * Icon size - 46*46 pixels;
 * Baseplate size - 44*44 pixels;
+* Symbol size - up to 32*32 pixels (X and Y don't have to be the same) when not fullscreen;
+
+### LAYERS:
+* Fake blur shadow - imitates a blurred looking shadow around the baseplate. Don't touch that layer.
+* Blob - adds a very subtle blob shadow below the baseplate. Don't touch this layer.
+* Baseplate - the basis shape of the icon
+* Symbol - 
+* Inset - creates a pitch black, 15% opaque, 3 pixels tall inset shadow at the bottom of the baseplate. Don't touch this player. 
