@@ -34,7 +34,8 @@ are allowed, but don't overuse this style;
 
 ### SYMBOL:
 
-Both gradients and plain colours are allowed;
+Both gradients (liner and radial) and plain colours are allowed;
+Try to avoid too harsh gradients;
 Transparency is allowed;
 
 # ADDITIONAL
@@ -46,4 +47,5 @@ Transparency is allowed;
 * If you really have to you can move the shadow below the symbol 1 pixel to the right too, like in the clock icon;
 
 ### EXTRA
-Do not make icons that look too Numix-y or too Nitrux-y, we ought keeping Ozon ozon styled and not Numix or Nitrux styled.
+* Do not make icons that look too Numix-y or too Nitrux-y, we ought keeping Ozon ozon styled and not Numix or Nitrux styled.
+* Try to make fullscreen symbols when possible;
