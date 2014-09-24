@@ -34,7 +34,7 @@ are allowed, but don't overuse this style;
 
 ### SYMBOL
 
-Both gradients (liner and radial) and plain colours are allowed;
+Both gradients (liner and radiant) and plain colours are allowed;
 Try to avoid too harsh gradients;
 Transparency is allowed;
 
@@ -54,5 +54,6 @@ Transparency is allowed;
 * Do not make too flat or too skeuomorphic icons. Our style is quasi-flat;
 * Avoid doing white symbols on colourful background icons;
 * If you have to add a fold effect put in in new layer above "basplate" and "symbol" layers, but below "inset" and one it is completed lock that layer. Check the "gnome-software.svg" icon for that effect;
+* DO NOT use the Inkscape blur. If you have to use a blurry looking elements use radiant gradients. Check the "applets-screenshooter.svg" for that;
 * Make sure everything is aligned to grid;
 * Check the icons we have made and study the techniques in them to learn how to make your icons on par with ours;
