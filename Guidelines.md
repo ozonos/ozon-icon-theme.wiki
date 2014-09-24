@@ -11,10 +11,15 @@ Please read these guides carefully and follow them. Avoid icons that look too Nu
 * Symbol size - up to 32*32 pixels (X and Y don't have to be the same) when not fullscreen;
 
 ### LAYERS:
-* Fake blur shadow - imitates a blurred looking shadow around the baseplate. Don't touch that layer.
-* Blob - adds a very subtle blob shadow below the baseplate. Don't touch this layer.
-* Baseplate - the basic shape of the icon. You can recolour its gradient.
-* Symbol - this layer contains the symbol itself.
-* Inset - creates a pitch black, 15% opaque, 3 pixels tall inset shadow at the bottom of the baseplate. Don't touch this player. 
+* Fake blur shadow - imitates a blurred looking shadow around the baseplate. Don't touch that layer;
+* Blob - adds a very subtle blob shadow below the baseplate. Don't touch this layer;
+* Baseplate - the basic shape of the icon. You can recolour its gradient;
+* Symbol - this layer contains the symbol itself;
+* Inset - creates a pitch black, 15% opaque, 3 pixels tall inset shadow at the bottom of the baseplate. Don't touch this player;
 
 # COLOURING:
+
+*Baseplate - unless you are gonna use a full screen symbol keep the baseplate linear gradient sticking to the same colour with the bottom colour darker and the top lighter. Exception like:
+![](http://www.clker.com/cliparts/y/1/C/1/I/N/rainbow-color-square-md.png)
+![](http://www.clker.com/cliparts/i/g/L/P/4/3/rainbow-square-md.png)
+![](http://heatherhanks.net/wp-content/uploads/2013/08/rainbow_square-1011x961.jpg)
