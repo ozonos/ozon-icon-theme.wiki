@@ -1,5 +1,6 @@
 # INTRODUCTION
 These guidelines are for applications icons and NOT for places and symbolics icons. The latter two are entire up to the Ozon team. Please don't do icons for any apps that come out of the box, these are also entirely up to the Ozon team. Feel free to do icons for apps that do not come out of the box. 
+Please read these guides carefully and follow them. Avoid icons that look too Numix-y or too Nitrux-y, we ought keeping Ozon ozon styled and not Numix or Nitrux styled.
 
 # ICON ANATOMY
 
@@ -12,6 +13,8 @@ These guidelines are for applications icons and NOT for places and symbolics ico
 ### LAYERS:
 * Fake blur shadow - imitates a blurred looking shadow around the baseplate. Don't touch that layer.
 * Blob - adds a very subtle blob shadow below the baseplate. Don't touch this layer.
-* Baseplate - the basis shape of the icon
-* Symbol - 
+* Baseplate - the basic shape of the icon. You can recolour its gradient.
+* Symbol - this layer contains the symbol itself.
 * Inset - creates a pitch black, 15% opaque, 3 pixels tall inset shadow at the bottom of the baseplate. Don't touch this player. 
+
+# COLOURING:
