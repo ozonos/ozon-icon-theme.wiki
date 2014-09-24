@@ -19,7 +19,9 @@ Please read these guides carefully and follow them. Avoid icons that look too Nu
 
 # COLOURING:
 
-*Baseplate - unless you are gonna use a full screen symbol keep the baseplate linear gradient sticking to the same colour with the bottom colour darker and the top lighter. Exceptions like:
+### BASEPLATE
+
+Unless you are gonna use a full screen symbol keep the baseplate linear gradient sticking to the same colour with the bottom colour darker and the top lighter. Exceptions like:
 * ![](http://www.clker.com/cliparts/y/1/C/1/I/N/rainbow-color-square-md.png)
 * ![](http://www.clker.com/cliparts/i/g/L/P/4/3/rainbow-square-md.png)
 * ![](http://heatherhanks.net/wp-content/uploads/2013/08/rainbow_square-1011x961.jpg)
