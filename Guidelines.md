@@ -18,7 +18,7 @@ In order to submit an icon please to a pull request and in it attach a 240*240 p
 * Symbol - this layer contains the symbol itself;
 * Inset - creates a pitch black, 15% opaque, 3 pixels tall inset shadow at the bottom of the baseplate. Don't touch this player;
 
-# COLOURING:
+# COLOURING
 
 ### BASEPLATE
 
@@ -32,7 +32,7 @@ are allowed, but don't overuse this style;
 
 * Avoid too dark or dull grey colours when possible;
 
-### SYMBOL:
+### SYMBOL
 
 Both gradients (liner and radial) and plain colours are allowed;
 Try to avoid too harsh gradients;
