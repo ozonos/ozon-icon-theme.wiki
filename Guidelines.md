@@ -49,3 +49,7 @@ Transparency is allowed;
 ### EXTRA
 * Do not make icons that look too Numix-y or too Nitrux-y, we ought keeping Ozon ozon styled and not Numix or Nitrux styled.
 * Try to make fullscreen symbols when possible;
+* Do not make too flat or too skeuomorphic icons. Our style is quasi-flat;
+* Avoid doing white symbols on colourful background icons;
+* If you have to add a fold effect put in in new layer above "basplate" and "symbol" layers, but below "inset" and one it is completed lock that layer. Check the "gnome-software.svg" icon for that effect;
+* Make sure everything is aligned to grid;
