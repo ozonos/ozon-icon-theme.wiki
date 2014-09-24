@@ -44,7 +44,9 @@ Transparency is allowed;
 
 * If you are going with a not fullscreen symbol that doesn't use transparency make start black 15% opaque shadow 1 pixel below it. If the symbol consists of multiple elements  press Ctrl +A on the symbol layer, then Ctrl + D, then merge the dublicate you just made, colour it pitch black and make it 15% opaque, move it 1 pixel below the symbol itself and then move it behind the symbol;
 
-* If you really have to you can move the shadow below the symbol 1 pixel to the right too, like in the clock icon;
+* If you really have to you can move the shadow below the symbol 1 pixel to the right too, like in the clock ("preferences-system-time.svg") icon;
+
+* You can try different shadowing if you feel like it would looks better, but if possible stick to the one described above;
 
 ### EXTRA
 * Do not make icons that look too Numix-y or too Nitrux-y, we ought keeping Ozon ozon styled and not Numix or Nitrux styled.
@@ -53,3 +55,4 @@ Transparency is allowed;
 * Avoid doing white symbols on colourful background icons;
 * If you have to add a fold effect put in in new layer above "basplate" and "symbol" layers, but below "inset" and one it is completed lock that layer. Check the "gnome-software.svg" icon for that effect;
 * Make sure everything is aligned to grid;
+* Check the icons we have made and study the techniques in them to learn how to make your icons on par with ours;
