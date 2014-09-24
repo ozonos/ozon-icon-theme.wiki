@@ -1,6 +1,7 @@
 # INTRODUCTION
 These guidelines are for applications icons and NOT for places and symbolics icons. The latter two are entire up to the Ozon team. Please don't do icons for any apps that come out of the box, these are also entirely up to the Ozon team. Feel free to do icons for apps that do not come out of the box. 
 Please read these guides carefully and follow them. Avoid icons that look too Numix-y or too Nitrux-y, we ought keeping Ozon ozon styled and not Numix or Nitrux styled.
+In order to submit an icon please to a pull request and in it attach a 240*240 pixel preview of the icon as a .png image. We will review you request and if it is good enough - we will merge it. If it is not we will tell you what needs adjustment, so you can fix it.
 
 # ICON ANATOMY
 
@@ -21,10 +22,14 @@ Please read these guides carefully and follow them. Avoid icons that look too Nu
 
 ### BASEPLATE
 
-Unless you are gonna use a full screen symbol keep the baseplate linear gradient sticking to the same colour with the bottom colour darker and the top lighter. Exceptions like:
+* Unless you are gonna use a full screen symbol keep the baseplate linear gradient sticking to the same colour with the bottom colour darker and the top lighter. Exceptions like:
 
 ![](http://www.clker.com/cliparts/y/1/C/1/I/N/rainbow-color-square-md.png)
 ![](http://www.clker.com/cliparts/i/g/L/P/4/3/rainbow-square-md.png)
 ![](http://heatherhanks.net/wp-content/uploads/2013/08/rainbow_square-1011x961.jpg)
 
-are allowed, but don't overuse this style
+are allowed, but don't overuse this style;
+
+* Avoid too dark or dull grey colours when possible;
+
+### SYMBOL:
