@@ -4,6 +4,6 @@ These guidelines are for applications icons and NOT for places and symbolics ico
 # ICON ANATOMY
 
 ### SIZES
-Canvas size - 48*48 pixels;
-Icon size - 46*46 pixels;
-Baseplate size - 44*44 pixels;
+* Canvas size - 48*48 pixels;
+* Icon size - 46*46 pixels;
+* Baseplate size - 44*44 pixels;
