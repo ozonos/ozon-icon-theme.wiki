@@ -12,11 +12,11 @@ In order to submit an icon please to a pull request and in it attach a 240*240 p
 * Symbol size - up to 32*32 pixels (X and Y don't have to be the same) when not fullscreen;
 
 ### LAYERS:
-* Fake blur shadow - imitates a blurred looking shadow around the baseplate. Don't touch that layer;
+* Fake blur shadow - imitates a blurred looking shadow around the baseplate. Don't touch this layer;
 * Blob - adds a very subtle blob shadow below the baseplate. Don't touch this layer;
 * Baseplate - the basic shape of the icon. You can recolour its gradient;
 * Symbol - this layer contains the symbol itself;
-* Inset - creates a pitch black, 15% opaque, 3 pixels tall inset shadow at the bottom of the baseplate. Don't touch this player;
+* Inset - creates a pitch black, 15% opaque, 3 pixels tall inset shadow at the bottom of the baseplate. Don't touch this layer;
 
 # COLOURING
 
@@ -46,14 +46,14 @@ Transparency is allowed;
 
 * If you really have to you can move the shadow below the symbol 1 pixel to the right too, like in the clock ("preferences-system-time.svg") icon;
 
-* You can try different shadowing if you feel like it would looks better, but if possible stick to the one described above;
+* You can try different shadowing if you feel like it would look better, but if possible stick to the one described above;
 
 ### EXTRA
-* Do not make icons that look too Numix-y or too Nitrux-y, we ought keeping Ozon ozon styled and not Numix or Nitrux styled.
+* Do not make icons that look too Numix-y or too Nitrux-y, we ought keeping Ozon ozon styled and not Numix or Nitrux styled;
 * Try to make fullscreen symbols when possible;
 * Do not make too flat or too skeuomorphic icons. Our style is quasi-flat;
 * Avoid doing white symbols on colourful background icons;
-* If you have to add a fold effect put in in new layer above "basplate" and "symbol" layers, but below "inset" and one it is completed lock that layer. Check the "gnome-software.svg" icon for that effect;
+* If you have to add a fold effect put in in new layer above "baseplate" and "symbol" layers, but below "inset" and one it is completed lock that layer. Check the "gnome-software.svg" icon for that effect;
 * DO NOT use the Inkscape blur. If you have to use a blurry looking elements use radiant gradients. Check the "applets-screenshooter.svg" for that;
 * Make sure everything is aligned to grid;
 * Check the icons we have made and study the techniques in them to learn how to make your icons on par with ours;
