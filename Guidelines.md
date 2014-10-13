@@ -3,6 +3,8 @@ These guidelines are for applications icons and NOT for places and symbolic icon
 Please read these guides carefully and follow them.
 In order to submit an icon please to a pull request and in it attach a 240*240 pixel preview of the icon as a .png image. We will review you request and if it is good enough - we will merge it. If it is not we will tell you what needs adjustment, so you can fix it.
 
+# Video tutorial
+Watch this video tutorial to learn more about our design techniques - https://plus.google.com/b/114059589828649263886/114059589828649263886/posts/8wQ96KouS1h
 # ICON ANATOMY
 
 ### SIZES
