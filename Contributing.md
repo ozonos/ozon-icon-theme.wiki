@@ -2,7 +2,7 @@
 
   2. Click the fork button in the top right of the repo. This** creates a copy ("fork") of the Ozon icon theme** code on your GitHub account. Wait til it's done to move on. ![screenshot - 131014 - 19 28 35](https://cloud.githubusercontent.com/assets/5920259/4618126/c3ca0cb2-5306-11e4-8e48-2f8e2feb30a8.png)
 
-  3. Open your terminal and run the command  ```git clone https://github.com/EndlessCorridor/ozon-icon-theme.git```**. This **downloads ("clones") your fork of the code to your computer**.
+  3. Open your terminal and run the command  ```git clone https://github.com/$YOURUSERNAME/ozon-icon-theme.git```**. This **downloads ("clones") your fork of the code to your computer**.
 
   4. Using a file-manager **copy the icons you've made into the Ozon/48x48/apps``` directory** of your cloned fork.
 
